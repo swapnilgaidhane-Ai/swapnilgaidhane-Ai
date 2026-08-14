@@ -1,5 +1,5 @@
-# 💫 About Me:
-Hey, I’m Swapnil.<br><br>A developer who loves turning ideas into real projects.<br>Currently exploring AI, Machine Learning and Full Stack Development.<br>I build, break, learn, and build again.<br>Always curious about what I can create next.<br><br>
+# Hey, I’m Swapnil
+<br><br>A developer who loves turning ideas into real projects.<br>Currently exploring AI, Machine Learning and Full Stack Development.<br>I build, break, learn, and build again.<br>Always curious about what I can create next.<br><br>
 
 
 ## 🌐 Socials:
